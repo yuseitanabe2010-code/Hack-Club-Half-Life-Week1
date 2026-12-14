@@ -20,5 +20,6 @@ This is the finsihed PCB design.
 [SL2.1A_USB_Hub_BOM.csv](https://github.com/user-attachments/files/33315746/SL2.1A_USB_Hub_BOM.csv)
 This is the 3d model of the PCB.
 
-<img width="888" height="455" alt="costofbill" src="https://github.com/user-attachments/assets/611be7e7-6843-481a-840c-b5250dbd6cfa" />
+<img width="895" height="647" alt="week1bom" src="https://github.com/user-attachments/assets/81aef3d7-d637-4bdf-ac55-a09f210dbe18" />
+
 BOM with link to suppliers
